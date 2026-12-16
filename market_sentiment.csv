@@ -1,63 +1,49 @@
 Stock,Headline,Sentiment,Score,Confidence,Timestamp
-Infosys,Infosys Share Price Falls Over 2% Intraday While Wipro and TCS Lead Recovery in IT Stocks - Kotak Neo,NEGATIVE,-1,0.824,2026-12-16 02:48:10
-Infosys,"Infosys Q3 FY27 results schedule: Check date, time, share price trend and past performance - Upstox",NEUTRAL,0,0.931,2026-12-16 02:48:10
-Infosys,Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD - Livemint,NEGATIVE,-1,0.972,2026-12-16 02:48:10
-Infosys,"SBI Life, Sun Pharma, Power Grid, Infosys top gainers and losers on Nifty and Sensex on Tuesday - The Economic Times",NEUTRAL,0,0.489,2026-12-16 02:48:10
-Infosys,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline",POSITIVE,1,0.702,2026-12-16 02:48:10
-Infosys,"Stocks to watch, Dec 16: Maruti Suzuki, Nykaa, HDFC Bank, Infosys, Firstsource Solutions, Sky Gold, others in focus - Upstox",NEUTRAL,0,0.864,2026-12-16 02:48:10
-Infosys,Infosys recognized as Leader in Forrester Wave for infrastructure outsourcing - scanx.trade,POSITIVE,1,0.89,2026-12-16 02:48:11
-Infosys,"TCS, Infosys or HCLTech: Which IT major is best placed for the AI boom? - CNBC TV18",NEUTRAL,0,0.909,2026-12-16 02:48:11
-Reliance Industries,"Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",NEGATIVE,-1,0.971,2026-12-16 02:48:13
-Reliance Industries,"Reliance Industries shares drop 21% from Jan peak, but Motilal Oswal sees 18% upside as a key overhang cle - The Economic Times",NEGATIVE,-1,0.973,2026-12-16 02:48:13
-Reliance Industries,"Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",POSITIVE,1,0.85,2026-12-16 02:48:13
-Reliance Industries,Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak - Yahoo Finance,NEUTRAL,0,0.828,2026-12-16 02:48:13
-Reliance Industries,"Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders? - Livemint",NEUTRAL,0,0.511,2026-12-16 02:48:13
-Reliance Industries,"Jefferies trims Reliance Industries weight in India model portfolio, turns underweight on IT. What are its - The Economic Times",NEUTRAL,0,0.712,2026-12-16 02:48:13
-Reliance Industries,"Reliance Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",NEUTRAL,0,0.94,2026-12-16 02:48:13
-Reliance Industries,"Reliance Shares Slide 4th Day, Market Cap Erodes - Rediff MoneyWiz",NEGATIVE,-1,0.947,2026-12-16 02:48:13
-HDFC Bank,"Stock Of The Day 
-
-Buy HDFC Bank Futures:
-SL 865 Tgt 883, 890, 898
-FIIs favourite stock
-
-Buy Bajaj Finance Futures:
-SL 1090 Tgt 1114, 1125, 1135
-Another FIIs favourite stock
-
-Sell Muthoot Fin Futures:
-SL 2505 Tgt 2450, 2425, 2400
-Sharp fall in gold prices
-
-#StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket - Facebook",NEGATIVE,-1,0.824,2026-12-16 02:48:16
-HDFC Bank,"Stocks to watch, Dec 16: Maruti Suzuki, Nykaa, HDFC Bank, Infosys, Firstsource Solutions, Sky Gold, others in focus - Upstox",NEUTRAL,0,0.864,2026-12-16 02:48:16
-HDFC Bank,"Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy,... - Moneycontrol.com",NEUTRAL,0,0.939,2026-12-16 02:48:16
-HDFC Bank,"HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",POSITIVE,1,0.909,2026-12-16 02:48:16
-HDFC Bank,"HDFC Bank shares edges higher after management reshuffle, ESOP grant - BusinessLine",POSITIVE,1,0.88,2026-12-16 02:48:16
-HDFC Bank,Yes Bank Shares Leap Over 12% After HDFC Bank Group Gets Nod For Stake Purchase - NDTV Profit,POSITIVE,1,0.773,2026-12-16 02:48:16
-HDFC Bank,HDFC Bank names N Srinivasan to run operations as Gourab Roy retires - PRESS Insider,NEUTRAL,0,0.932,2026-12-16 02:48:16
-HDFC Bank,"HDFC Bank Share Price Rises 2.46% to ₹817.75, Hits 3-Month High: 5 Factors Driving the Rally - India Infoline",POSITIVE,1,0.72,2026-12-16 02:48:17
-TCS,TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo,POSITIVE,1,0.93,2026-12-16 02:48:19
-TCS,TCS - Comparison Results - Equitymaster,NEUTRAL,0,0.923,2026-12-16 02:48:19
-TCS,"TCS share price surges 28% in October, hits over 7-month high; here's why - Business Standard",POSITIVE,1,0.721,2026-12-16 02:48:19
-TCS,Tecsys (TSX:TCS) Stock Fair Value Rises After Analysts Lift Targets On Strong Outlook - Yahoo Finance,POSITIVE,1,0.915,2026-12-16 02:48:19
-TCS,TCS shares gain 3% ahead of Q2 results: What could turn around the stock after a 34% fall in 2026? - Upstox,NEGATIVE,-1,0.52,2026-12-16 02:48:19
-TCS,"Stock to buy today: TCS (₹2,575) - BusinessLine",NEUTRAL,0,0.935,2026-12-16 02:48:19
-TCS,TCS Launches 10th Gemini Experience Center With Google Cloud; Shares Fall 1.14% - HDFC Sky,NEGATIVE,-1,0.963,2026-12-16 02:48:20
-TCS,(TCS) Long Term Investment Analysis (TCS:CA) - Stock Traders Daily,NEUTRAL,0,0.944,2026-12-16 02:48:20
-ICICI Bank,"ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",NEUTRAL,0,0.949,2026-12-16 02:48:22
-ICICI Bank,ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate Notes - Nasdaq,NEUTRAL,0,0.906,2026-12-16 02:48:22
-ICICI Bank,"ICICI Bank Limited (ICICIBANK.BO) stock price, news, quote and history - Yahoo Finance Australia",NEUTRAL,0,0.951,2026-12-16 02:48:22
-ICICI Bank,ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo,POSITIVE,1,0.653,2026-12-16 02:48:22
-ICICI Bank,"Gold, ICICI Bank, India exposure: Chris Wood's market playbook - Business Standard",NEUTRAL,0,0.918,2026-12-16 02:48:22
-ICICI Bank,"SBI, ICICI Bank, HDFC Bank, Axis Bank: MFs sold bank stocks, bought RIL, TCS, ITC shares in Nov - Business Today",NEUTRAL,0,0.917,2026-12-16 02:48:22
-ICICI Bank,"ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",POSITIVE,1,0.834,2026-12-16 02:48:22
-ICICI Bank,"Stock Research, Market Insights & Trading Ideas - ICICI Direct",NEUTRAL,0,0.94,2026-12-16 02:48:22
-Nifty 50,"Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",NEGATIVE,-1,0.913,2026-12-16 02:48:25
-Nifty 50,"Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",NEUTRAL,0,0.538,2026-12-16 02:48:25
-Nifty 50,"Nifty In Red, IPOs In Green: India's Stock Market Has A New Winner - NDTV",POSITIVE,1,0.748,2026-12-16 02:48:25
-Nifty 50,"Stock Market Today Live: Stock to buy today: Bharat Forge (₹1,981.60) - BusinessLine",NEUTRAL,0,0.935,2026-12-16 02:48:25
-Nifty 50,"Kotak Neo: Nifty-50 to Hit 28,980 by Dec 2027, 12% Gain - Rediff MoneyWiz",POSITIVE,1,0.561,2026-12-16 02:48:25
-Nifty 50,India shares mixed at close of trade; Nifty 50 up 0.05% - Investing.com India,NEGATIVE,-1,0.511,2026-12-16 02:48:25
-Nifty 50,"Nifty prediction for tomorrow by experts, Dec16: Gap up or down? Bulls hover near 26K; LG, JSW Infra top stocks to buy - Livemint",POSITIVE,1,0.717,2026-12-16 02:48:25
-Nifty 50,Trade setup for Dec 15: Can NIFTY50 defend opening gains on Tuesday? GIFT NIFTY indicates a gap-up start - Upstox,POSITIVE,1,0.873,2026-12-16 02:48:25
+Infosys,Infosys Share Price Falls Over 3% as Nifty IT Stocks Slide. What Is Driving the Sell-Off? - Kotak Neo,NEGATIVE,-1,0.891,2026-12-16 13:58:02
+Infosys,"Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",NEGATIVE,-1,0.957,2026-12-16 13:58:02
+Infosys,"Infosys Q3 FY27 results schedule: Check date, time, share price trend and past performance - Upstox",NEUTRAL,0,0.931,2026-12-16 13:58:02
+Infosys,"Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares - Moneycontrol.com",NEGATIVE,-1,0.969,2026-12-16 13:58:02
+Infosys,"Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",NEGATIVE,-1,0.945,2026-12-16 13:58:02
+Infosys,"Infosys, HCL Tech, LTM shares: 3 reasons why IT stocks are falling today - Business Today",NEGATIVE,-1,0.957,2026-12-16 13:58:02
+Infosys,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline",POSITIVE,1,0.702,2026-12-16 13:58:03
+Infosys,Infosys Share Price Falls Over 2% Intraday While Wipro and TCS Lead Recovery in IT Stocks - Kotak Neo,NEGATIVE,-1,0.824,2026-12-16 13:58:03
+Reliance Industries,"Reliance Industries shares drop 21% from Jan peak, but Motilal Oswal sees 18% upside as a key overhang cle - The Economic Times",NEGATIVE,-1,0.973,2026-12-16 13:58:05
+Reliance Industries,"Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",NEGATIVE,-1,0.971,2026-12-16 13:58:05
+Reliance Industries,"Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",POSITIVE,1,0.85,2026-12-16 13:58:05
+Reliance Industries,"Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",NEGATIVE,-1,0.957,2026-12-16 13:58:05
+Reliance Industries,Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak - Yahoo Finance,NEUTRAL,0,0.828,2026-12-16 13:58:05
+Reliance Industries,"Reliance shares slide over 3%, extend losses for 4th straight day - ET EnergyWorld",NEGATIVE,-1,0.958,2026-12-16 13:58:05
+Reliance Industries,"Reliance Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",NEUTRAL,0,0.94,2026-12-16 13:58:05
+Reliance Industries,Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook,NEUTRAL,0,0.877,2026-12-16 13:58:06
+HDFC Bank,"HDFC Bank share price target raised by Bernstein, retains lender as top pick among bank stocks - The Economic Times",POSITIVE,1,0.653,2026-12-16 13:58:08
+HDFC Bank,"MFs offload ₹7,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries - Business Standard",NEUTRAL,0,0.912,2026-12-16 13:58:08
+HDFC Bank,"HDFC Bank shares edges higher after management reshuffle, ESOP grant - BusinessLine",POSITIVE,1,0.88,2026-12-16 13:58:08
+HDFC Bank,"HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list - Livemint",POSITIVE,1,0.827,2026-12-16 13:58:08
+HDFC Bank,HDFC Bank shares holds flat after early gains fade - BusinessLine,NEGATIVE,-1,0.932,2026-12-16 13:58:08
+HDFC Bank,"HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside - The Economic Times",POSITIVE,1,0.725,2026-12-16 13:58:08
+HDFC Bank,"Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here - Livemint",NEUTRAL,0,0.938,2026-12-16 13:58:09
+HDFC Bank,HDFC Bank to Paytm: Bernstein sees 16% to 43% upside potential in 5 financial stocks - The Financial Express,POSITIVE,1,0.825,2026-12-16 13:58:09
+TCS,"Accenture Q1 Results Tomorrow as Infosys, TCS and Other IT Stocks Face Selling Pressure - Kotak Neo",NEUTRAL,0,0.434,2026-12-16 13:58:11
+TCS,"IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session - NDTV Profit",NEGATIVE,-1,0.969,2026-12-16 13:58:11
+TCS,"Tata Consultancy Services' Study Shows Manufacturers Report Margin, Output Gains from AI - marketscreener.com",POSITIVE,1,0.611,2026-12-16 13:58:11
+TCS,TCS Study Finds 86% of AI-Using Manufacturers Report Margin Gains; Shares Fall 1.71% - HDFC Sky,NEGATIVE,-1,0.968,2026-12-16 13:58:11
+TCS,TCS study finds 86% of manufacturers using AI see margin gains - scanx.trade,POSITIVE,1,0.61,2026-12-16 13:58:11
+TCS,"Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio? - The Economic Times",NEUTRAL,0,0.904,2026-12-16 13:58:12
+TCS,"Why IT stocks are down today? TCS, Infosys, Wipro lead losses as Sensex, Nifty fall | Time to buy for returns ahead? - Livemint",NEGATIVE,-1,0.941,2026-12-16 13:58:12
+TCS,"TCS share price surges 28% in October, hits over 7-month high; here's why - Business Standard",POSITIVE,1,0.721,2026-12-16 13:58:12
+ICICI Bank,"HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list - Livemint",POSITIVE,1,0.827,2026-12-16 13:58:14
+ICICI Bank,"Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target... - Moneycontrol.com",POSITIVE,1,0.582,2026-12-16 13:58:14
+ICICI Bank,ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate Notes - Nasdaq,NEUTRAL,0,0.906,2026-12-16 13:58:14
+ICICI Bank,Moody's Assigns ICICI Bank First-Time XG Issuer Rating - marketscreener.com,NEUTRAL,0,0.934,2026-12-16 13:58:15
+ICICI Bank,"Gold, ICICI Bank, India exposure: Chris Wood's market playbook - Business Standard",NEUTRAL,0,0.918,2026-12-16 13:58:15
+ICICI Bank,ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo,POSITIVE,1,0.653,2026-12-16 13:58:15
+ICICI Bank,"ICICI Bank Limited (ICICIBANK.BO) stock price, news, quote and history - Yahoo Finance Australia",NEUTRAL,0,0.951,2026-12-16 13:58:15
+ICICI Bank,"ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",POSITIVE,1,0.834,2026-12-16 13:58:15
+Nifty 50,"Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",NEGATIVE,-1,0.901,2026-12-16 13:58:17
+Nifty 50,"Closing Bell: Markets snap 3-day fall on RBI rate hike; Sensex jumps 430 pts, Nifty at 25,700 - Moneycontrol.com",NEGATIVE,-1,0.949,2026-12-16 13:58:17
+Nifty 50,Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo,NEGATIVE,-1,0.686,2026-12-16 13:58:17
+Nifty 50,"Market wrap, Dec 16: SENSEX drops 1.1%, NIFTY50 ends at 25,652 amid selloff cues; HCL Tech, Infosys, among top losers - Upstox",NEGATIVE,-1,0.963,2026-12-16 13:58:18
+Nifty 50,India stocks lower at close of trade; Nifty 50 down 0.97% - Investing.com,NEGATIVE,-1,0.954,2026-12-16 13:58:18
+Nifty 50,Stock Market Crash Today? Here Are 5 Reasons Why Sensex and Nifty 50 Are Falling - Dalal Street Investment Journal,NEUTRAL,0,0.607,2026-12-16 13:58:18
+Nifty 50,"Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",NEGATIVE,-1,0.968,2026-12-16 13:58:18
+Nifty 50,"Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India",NEGATIVE,-1,0.944,2026-12-16 13:58:18
