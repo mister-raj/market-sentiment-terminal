@@ -1,49 +1,41 @@
 Stock,Headline,Sentiment,Score,Confidence,Timestamp
-Infosys,"Biggest Stocks Took The Hardest Hit In 2026: Infosys, TCS Lost Over 20%. Check Full List - NDTV Profit",NEGATIVE,-1,0.837,2027-01-01 02:25:53
-Infosys,"Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power - Business Standard",NEUTRAL,0,0.943,2027-01-01 02:25:53
-Infosys,"Infosys , underperforms market - MarketWatch",POSITIVE,1,0.907,2027-01-01 02:25:53
-Infosys,"Market in 2026: Infosys, TCS and ITC struggle while BSE, BEL and Eicher Motors shine - CNBC TV18",NEGATIVE,-1,0.931,2027-01-01 02:25:53
-Infosys,Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks - Kotak Neo,NEGATIVE,-1,0.941,2027-01-01 02:25:53
-Infosys,Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026 - Livemint,NEGATIVE,-1,0.969,2027-01-01 02:25:53
-Infosys,"TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead? - Business Today",NEUTRAL,0,0.911,2027-01-01 02:25:53
-Infosys,Infosys shares fall 2% amid broad IT sell-off; here’s the latest update investors should know - Upstox,NEGATIVE,-1,0.854,2027-01-01 02:25:53
-Reliance Industries,"Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",POSITIVE,1,0.85,2027-01-01 02:25:56
-Reliance Industries,Reliance Industries Limited Takes Direct 50.94% Network18 Stake - Multibagg AI,NEUTRAL,0,0.943,2027-01-01 02:25:56
-Reliance Industries,"Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders? - Livemint",NEUTRAL,0,0.511,2027-01-01 02:25:56
-Reliance Industries,"Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",NEGATIVE,-1,0.971,2027-01-01 02:25:56
-Reliance Industries,"Reliance Industries rises Thursday, outperforms market - MarketWatch",POSITIVE,1,0.931,2027-01-01 02:25:56
-Reliance Industries,"Reliance shares slide over 3%, extend losses for 4th straight day - ET EnergyWorld",NEGATIVE,-1,0.958,2027-01-01 02:25:56
-Reliance Industries,Reliance Industries Q2FY27 Results: EBITDA beats estimates by 9%; GS maintains Buy - scanx.trade,POSITIVE,1,0.931,2027-01-01 02:25:56
-Reliance Industries,Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do? - Livemint,NEGATIVE,-1,0.915,2027-01-01 02:25:56
-HDFC Bank,"Stocks in news: HDFC Bank, Cupid, Lupin, Divi’s Labs, PNB, Axis Bank and Adani Energy - The Economic Times",NEUTRAL,0,0.93,2027-01-01 02:25:59
-HDFC Bank,HDFC Bank shares gain on year’s last day - BusinessLine,POSITIVE,1,0.718,2027-01-01 02:25:59
-HDFC Bank,"Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why - Livemint",NEUTRAL,0,0.925,2027-01-01 02:25:59
-HDFC Bank,HDFC Bank shares set for their worst calendar year since 2008 and there is a first to it as well - CNBC TV18,NEGATIVE,-1,0.943,2027-01-01 02:25:59
-HDFC Bank,HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14% - Business Today,NEGATIVE,-1,0.967,2027-01-01 02:25:59
-HDFC Bank,Why did HDFC Bank;s shares dip? - BusinessLine,NEGATIVE,-1,0.518,2027-01-01 02:25:59
-HDFC Bank,"Markets may scale new highs in 2027: Axis Direct bets on HDFC Bank, 8 others with up to 54% upside - The Economic Times",POSITIVE,1,0.615,2027-01-01 02:25:59
-HDFC Bank,"HDFC Bank shares falls, annual streak at risk - BusinessLine",NEGATIVE,-1,0.966,2027-01-01 02:25:59
-TCS,TCS shares gain 3% ahead of Jan 12 results - BusinessLine,POSITIVE,1,0.804,2027-01-01 02:26:02
-TCS,"Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge - Livemint",NEUTRAL,0,0.804,2027-01-01 02:26:02
-TCS,TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo,POSITIVE,1,0.93,2027-01-01 02:26:02
-TCS,"Biggest Stocks Took The Hardest Hit In 2026: Infosys, TCS Lost Over 20%. Check Full List - NDTV Profit",NEGATIVE,-1,0.837,2027-01-01 02:26:02
-TCS,"TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead? - Business Today",NEUTRAL,0,0.911,2027-01-01 02:26:02
-TCS,"Market in 2026: Infosys, TCS and ITC struggle while BSE, BEL and Eicher Motors shine - CNBC TV18",NEGATIVE,-1,0.931,2027-01-01 02:26:02
-TCS,"20 of 26 Traded Tata Group Stocks Falls in 2026: Which Were Hit Hardest, and Which Gained? - NiftyTrader",NEGATIVE,-1,0.681,2027-01-01 02:26:02
-TCS,"Dividend alert: TCS to IRCTC, record dates coming up for 3 stocks – Check details - The Financial Express",NEUTRAL,0,0.93,2027-01-01 02:26:02
-ICICI Bank,ICICI Bank App Down: Users Face Problems Accessing iMobile App and Net Banking Services - Kotak Neo,NEGATIVE,-1,0.965,2027-01-01 02:26:05
-ICICI Bank,"Stocks to watch: BHEL, ICICI Bank, IRFC, Asian Paints, Zydus Lifesciences - Business Standard",NEUTRAL,0,0.933,2027-01-01 02:26:05
-ICICI Bank,"ICICI Bank climbs Thursday, outperforms competitors - MarketWatch",POSITIVE,1,0.94,2027-01-01 02:26:05
-ICICI Bank,"Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why - Livemint",NEUTRAL,0,0.925,2027-01-01 02:26:05
-ICICI Bank,Ahead of Market: 10 things that will decide stock market action on Friday - The Economic Times,NEUTRAL,0,0.934,2027-01-01 02:26:05
-ICICI Bank,Stock markets rebound in early trade on buying in banks - The New Indian Express,POSITIVE,1,0.731,2027-01-01 02:26:05
-ICICI Bank,ICICI Bank Share Price Prediction for Tomorrow: Key Levels for 1 Jan 2027 - Univest,NEUTRAL,0,0.931,2027-01-01 02:26:05
-ICICI Bank,Banking Stocks vs IT Stocks vs Auto Stocks: Which Sector Outperformed In 2026? - NDTV Profit,NEUTRAL,0,0.63,2027-01-01 02:26:05
-Nifty 50,"Stock Market Today: Gift Nifty, US Fed Minutes To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 31 - NDTV Profit",POSITIVE,1,0.517,2027-01-01 02:26:08
-Nifty 50,"Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",POSITIVE,1,0.91,2027-01-01 02:26:08
-Nifty 50,Stock Market Today Live: - BusinessLine,NEUTRAL,0,0.938,2027-01-01 02:26:08
-Nifty 50,"Stock Market Today Highlights: Markets close in red; Sensex plunges over 600 points, Nifty below 25,080 - The Times of India",NEGATIVE,-1,0.935,2027-01-01 02:26:08
-Nifty 50,"Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4% - Business Standard",NEGATIVE,-1,0.958,2027-01-01 02:26:08
-Nifty 50,Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start - The Economic Times,NEGATIVE,-1,0.962,2027-01-01 02:26:08
-Nifty 50,"Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters",POSITIVE,1,0.47,2027-01-01 02:26:08
-Nifty 50,Nifty Faces Rare Losing Year. What History Tells Investors - NDTV,NEUTRAL,0,0.91,2027-01-01 02:26:08
+Infosys,"HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak - The Economic Times",NEUTRAL,0,0.815,2027-01-01 10:40:53
+Infosys,"Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power - Business Standard",NEUTRAL,0,0.943,2027-01-01 10:40:53
+Infosys,Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks - Kotak Neo,NEGATIVE,-1,0.941,2027-01-01 10:40:53
+Infosys,Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026 - Livemint,NEGATIVE,-1,0.969,2027-01-01 10:40:53
+Infosys,"Biggest Stocks Took The Hardest Hit In 2026: Infosys, TCS Lost Over 20%. Check Full List - NDTV Profit",NEGATIVE,-1,0.837,2027-01-01 10:40:53
+Infosys,"Infosys , underperforms market - MarketWatch",POSITIVE,1,0.907,2027-01-01 10:40:53
+Infosys,Infosys shares fall 2% amid broad IT sell-off; here’s the latest update investors should know - Upstox,NEGATIVE,-1,0.854,2027-01-01 10:40:53
+Infosys,"Market in 2026: Infosys, TCS and ITC struggle while BSE, BEL and Eicher Motors shine - CNBC TV18",NEGATIVE,-1,0.931,2027-01-01 10:40:53
+Reliance Industries,"Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",POSITIVE,1,0.85,2027-01-01 10:40:56
+Reliance Industries,"HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak - The Economic Times",NEUTRAL,0,0.815,2027-01-01 10:40:56
+Reliance Industries,"Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",NEGATIVE,-1,0.971,2027-01-01 10:40:56
+Reliance Industries,"Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders? - Livemint",NEUTRAL,0,0.511,2027-01-01 10:40:56
+Reliance Industries,"Reliance shares slide over 3%, extend losses for 4th straight day - ET EnergyWorld",NEGATIVE,-1,0.958,2027-01-01 10:40:56
+Reliance Industries,"Reliance Industries slips Wednesday, still outperforms market - MarketWatch",NEGATIVE,-1,0.798,2027-01-01 10:40:56
+Reliance Industries,Reliance Industries Q2FY27 Results: EBITDA beats estimates by 9%; GS maintains Buy - scanx.trade,POSITIVE,1,0.931,2027-01-01 10:40:56
+Reliance Industries,Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do? - Livemint,NEGATIVE,-1,0.915,2027-01-01 10:40:56
+HDFC Bank,"Stocks in news: HDFC Bank, Cupid, Lupin, Divi’s Labs, PNB, Axis Bank and Adani Energy - The Economic Times",NEUTRAL,0,0.93,2027-01-01 10:40:59
+HDFC Bank,HDFC Bank trades lower on first day of 2027 - BusinessLine,NEGATIVE,-1,0.962,2027-01-01 10:40:59
+HDFC Bank,HDFC Bank shares set for their worst calendar year since 2008 and there is a first to it as well - CNBC TV18,NEGATIVE,-1,0.943,2027-01-01 10:40:59
+HDFC Bank,HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14% - Business Today,NEGATIVE,-1,0.967,2027-01-01 10:40:59
+HDFC Bank,HDFC Bank shares gain on year’s last day - BusinessLine,POSITIVE,1,0.718,2027-01-01 10:40:59
+HDFC Bank,Why did HDFC Bank;s shares dip? - BusinessLine,NEGATIVE,-1,0.518,2027-01-01 10:40:59
+HDFC Bank,"HDFC Bank shares falls, annual streak at risk - BusinessLine",NEGATIVE,-1,0.966,2027-01-01 10:40:59
+HDFC Bank,"Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss - Livemint",NEUTRAL,0,0.779,2027-01-01 10:40:59
+TCS,"TCS vs Infosys at multi-year lows: Is it time to Buy, Hold or Sell? - The Financial Express",NEUTRAL,0,0.804,2027-01-01 10:41:02
+TCS,TCS shares gain 3% ahead of Jan 12 results - BusinessLine,POSITIVE,1,0.804,2027-01-01 10:41:02
+TCS,"Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates - Livemint",NEUTRAL,0,0.943,2027-01-01 10:41:02
+TCS,TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo,POSITIVE,1,0.93,2027-01-01 10:41:02
+TCS,"20 of 26 Traded Tata Group Stocks Falls in 2026: Which Were Hit Hardest, and Which Gained? - NiftyTrader",NEGATIVE,-1,0.681,2027-01-01 10:41:02
+TCS,"Biggest Stocks Took The Hardest Hit In 2026: Infosys, TCS Lost Over 20%. Check Full List - NDTV Profit",NEGATIVE,-1,0.837,2027-01-01 10:41:02
+TCS,"IT Q3 preview: Rupee appreciation to weight on margins; PL downgrades TCS, Wirpo, HCL Tech, LTTS - Business Today",NEGATIVE,-1,0.735,2027-01-01 10:41:02
+TCS,"Stock market today: NIFTY50 and SENSEX open in green; Infosys, TCS, Tech Mahindra among top gainers - Upstox",POSITIVE,1,0.884,2027-01-01 10:41:02
+ICICI Bank,ICICI Bank Share Price Rises 0.89% as Lender Restores Digital Banking Services After New Year's Eve Outage - Kotak Neo,POSITIVE,1,0.858,2027-01-01 10:41:05
+ICICI Bank,"Stocks to watch: BHEL, ICICI Bank, IRFC, Asian Paints, Zydus Lifesciences - Business Standard",NEUTRAL,0,0.933,2027-01-01 10:41:05
+ICICI Bank,"Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why - Livemint",NEUTRAL,0,0.925,2027-01-01 10:41:05
+ICICI Bank,Stock market predictions 2027: How high can Nifty go and which stocks could make you money? - The Economic Times,NEUTRAL,0,0.928,2027-01-01 10:41:05
+ICICI Bank,"Stock Market Update 1 January 2027: Sensex Fell Over 300 Pts; Nifty 50 Below 25,200 in Early Trading - Kotak Neo",NEGATIVE,-1,0.968,2027-01-01 10:41:05
+ICICI Bank,"ICICI, HDFC Bank to SBI: Bank stocks to watch for 2027—where experts see growth next - The Financial Express",NEUTRAL,0,0.823,2027-01-01 10:41:05
+ICICI Bank,Stock markets rebound in early trade on buying in banks - The New Indian Express,POSITIVE,1,0.731,2027-01-01 10:41:05
+ICICI Bank,"ICICI Bank Limited Filed Semi-Annual Report for the Six-Month Period Ended September 30, 2026 - Nasdaq",NEUTRAL,0,0.886,2027-01-01 10:41:05
